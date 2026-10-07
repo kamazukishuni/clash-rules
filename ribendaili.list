@@ -31,3 +31,8 @@ DOMAIN-SUFFIX,android.clients.google.com
 # 棕色尘埃2
 DOMAIN-SUFFIX,api.bd2.pmang.cloud
 DOMAIN-SUFFIX,neo-event-v3.msk.pmang.cloud
+# 钢琴软件
+DOMAIN-SUFFIX,assets.joytunes.com
+DOMAIN-SUFFIX,asla.joytunes.com
+DOMAIN-SUFFIX,apayments.hellosimply.com
+DOMAIN-SUFFIX,com-hellosimply-prod1.collector.snplow.net
